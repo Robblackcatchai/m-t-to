@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Météo de Gatineau</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="carte-meteo">
+            <h1>🏙️ Gatineau, Québec</h1>
+            <div class="date" id="date"></div>
+            <div class="icone" id="icone-meteo">🌤️</div>
+            <div class="temperature" id="temperature">--°C</div>
+            <div class="details">
+                <div class="detail">
+                    <span class="emoji">💨</span>
+                    <span id="vent">-- km/h</span>
+                </div>
+                <div class="detail">
+                    <span class="emoji">💧</span>
+                    <span id="humidite">--%</span>
+                </div>
+                <div class="detail">
+                    <span class="emoji">🌡️</span>
+                    <span id="ressenti">--°C</span>
+                </div>
+            </div>
+            <div class="footer" id="timestamp"></div>
+        </div>
+    </div>
+    <script src="meteo.js"></script>
+</body>
+</html>
